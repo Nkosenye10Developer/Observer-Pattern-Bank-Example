@@ -1,0 +1,7 @@
+C:\Users\damianf\Documents\2024\ONT401\Observer Pattern\Observer Pattern Bank Example\Observer Pattern Bank Example\bin\Debug\Observer Pattern Bank Example.exe.config
+C:\Users\damianf\Documents\2024\ONT401\Observer Pattern\Observer Pattern Bank Example\Observer Pattern Bank Example\bin\Debug\Observer Pattern Bank Example.exe
+C:\Users\damianf\Documents\2024\ONT401\Observer Pattern\Observer Pattern Bank Example\Observer Pattern Bank Example\bin\Debug\Observer Pattern Bank Example.pdb
+C:\Users\damianf\Documents\2024\ONT401\Observer Pattern\Observer Pattern Bank Example\Observer Pattern Bank Example\obj\Debug\Observer Pattern Bank Example.csproj.AssemblyReference.cache
+C:\Users\damianf\Documents\2024\ONT401\Observer Pattern\Observer Pattern Bank Example\Observer Pattern Bank Example\obj\Debug\Observer Pattern Bank Example.csproj.CoreCompileInputs.cache
+C:\Users\damianf\Documents\2024\ONT401\Observer Pattern\Observer Pattern Bank Example\Observer Pattern Bank Example\obj\Debug\Observer Pattern Bank Example.exe
+C:\Users\damianf\Documents\2024\ONT401\Observer Pattern\Observer Pattern Bank Example\Observer Pattern Bank Example\obj\Debug\Observer Pattern Bank Example.pdb
